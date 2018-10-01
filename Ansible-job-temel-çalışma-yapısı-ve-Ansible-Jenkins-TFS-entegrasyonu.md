@@ -4,6 +4,7 @@ Joblar direk olarak çalıştırılabildiği gibi, otomatik olarakta çalıştı
 
 Ansible genel yapısı:
 - jobların yönetim ve takip için Jenkins kullanılır. (1)
+
 - Jenkins pipeline olarak çalışır, alt seviyede ansible kullanılır.
 - Repo üzerindeki http sunucu üzerinden alınan konfig dosyaları ile merkezi olarak tüm agent konfigürasyonları yönetir. (2)
 -  Parameterik olarak çalışabilir.
